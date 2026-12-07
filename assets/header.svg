@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Kevin Wingert – Softwareentwicklung</title>
+  <desc id="desc">Webanwendungen, Schnittstellen und Automatisierung. Dunkler Hintergrund mit türkisfarbenen Akzenten.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0c1424"/>
+      <stop offset="1" stop-color="#132a3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <path d="M954 0V280M1030 0V280M1106 0V280M878 0V280M840 64H1200M840 140H1200M840 216H1200" stroke="#69ddcf" stroke-opacity=".09"/>
+  <rect x="55" y="57" width="5" height="166" rx="2.5" fill="#69ddcf"/>
+  <text x="86" y="86" fill="#69ddcf" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">SOFTWAREENTWICKLUNG</text>
+  <text x="82" y="156" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="55" font-weight="700">Kevin Wingert</text>
+  <text x="86" y="207" fill="#c6d4e4" font-family="Arial, sans-serif" font-size="21">Webanwendungen · Schnittstellen · Automatisierung</text>
+  <path d="M975 103L940 140L975 177M1060 103L1095 140L1060 177M1033 92L1003 188" fill="none" stroke="#69ddcf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
